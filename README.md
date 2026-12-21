@@ -1,6 +1,7 @@
 # HLTH-20021: Formal Statistical Learning Theory for Epidemic Outbreak Prediction (Lean 4)
 
 [![Verify Lean 4](https://github.com/sntntHb/hlth-20021-ml-epidemic-prediction-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20021-ml-epidemic-prediction-lean4/actions/workflows/verify-lean4.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25467705.svg)](https://doi.org/10.5281/zenodo.25467705)
 
 Machine-checked, standalone **Lean 4** (`leanprover/lean4:v4.36.0`, zero external dependencies, `Init`-only) resolution of the core methodological and statistical open problems in **HLTH-20021** (Faruk Obansa Muhammed, Austin Olom Ogar, Muhammad A. Suleiman, and Saleh El-Yakub Abdullahi, *"Machine Learning for Epidemic Outbreak Prediction: Recent Advances and Open Problems"*, *NIPES Journal of Science and Technology Research* **7**(4), si75, 2025, `doi:10.37933/nipes/7.4.2025.si75`).
 
@@ -26,3 +27,9 @@ python3 verify_all.py
 ## Files
 - `MLEpidemicPredictionResolution.lean`: Standalone zero-import Lean 4.36.0 formalization (`HLTH20021` namespace).
 - `verify_all.py`: Independent randomized and exact-rational verification suite.
+
+## Citation
+
+- **Version DOI (v1.0.1):** [10.5281/zenodo.25467705](https://doi.org/10.5281/zenodo.25467705)
+- **Concept DOI (all versions):** [10.5281/zenodo.25467704](https://doi.org/10.5281/zenodo.25467704)
+- **Zenodo Record:** https://zenodo.org/records/25467705
