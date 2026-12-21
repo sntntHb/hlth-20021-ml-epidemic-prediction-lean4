@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Pure Lean 4 Formal Resolution of HLTH-20021: Proper Scoring, Distribution-Shift Amplification, Hybrid Ensemble Dominance, and Early-Warning Calibration in Epidemic ML"
+message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
+type: software
+authors:
+  - alias: sntntHb
+    name: sntntHb
+repository-code: "https://github.com/sntntHb/hlth-20021-ml-epidemic-prediction-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-17"
+keywords:
+  - lean4
+  - formal-verification
+  - epidemic-forecasting
+  - machine-learning
+  - proper-scoring-rules
+  - early-warning-systems
+  - hlth-20021
