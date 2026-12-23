@@ -1,4 +1,4 @@
-# HLTH-20021: Formal Statistical Learning Theory for Epidemic Outbreak Prediction (Lean 4)
+# HLTH-20021: Lean 4 Mathematical Model Formalization for HLTH-20021: hlth-20021-ml-epidemic-prediction-lean4
 
 [![Verify Lean 4](https://github.com/sntntHb/hlth-20021-ml-epidemic-prediction-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20021-ml-epidemic-prediction-lean4/actions/workflows/verify-lean4.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25467705.svg)](https://doi.org/10.5281/zenodo.25467705)
@@ -33,3 +33,7 @@ python3 verify_all.py
 - **Version DOI (v1.0.1):** [10.5281/zenodo.25467705](https://doi.org/10.5281/zenodo.25467705)
 - **Concept DOI (all versions):** [10.5281/zenodo.25467704](https://doi.org/10.5281/zenodo.25467704)
 - **Zenodo Record:** https://zenodo.org/records/25467705
+
+## Scope & Limitations
+
+This repository provides a standalone Lean 4 (`v4.36.0`, `Init`-only) formalization of a theoretical mathematical model inspired by the cited literature. The machine-checked proofs establish properties of the formal mathematical model itself and **do not claim to resolve the underlying empirical, clinical, epidemiological, or public-health policy open problems** discussed in the referenced work.

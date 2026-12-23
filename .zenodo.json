@@ -1,0 +1,26 @@
+{
+  "title": "Lean 4 Mathematical Model Formalization for HLTH-20021: hlth-20021-ml-epidemic-prediction-lean4",
+  "description": "<p>This repository provides a machine-checked Lean 4 mathematical model formalization motivated by <strong>HLTH-20021</strong> (Faruk Obansa Muhammed, Austin Olom Ogar, Muhammad A. Suleiman, and Saleh El-Yakub Abdullahi, <em>Machine Learning for Epidemic Outbreak Prediction: Recent Advances and Open Problems</em>, <em>NIPES Journal of Science and Technology Research</em> *<em>7</em>*(4). It formalizes idealized mathematical structures related to <strong>hlth-20021-ml-epidemic-prediction-lean4</strong>; it is a theoretical formalization and does not claim to resolve empirical, clinical, or policy open questions of the source literature.</p><p>Over an arbitrary ordered field <code>K</code>, 2 main theorems are proved: (1) <code>brier_exact_decomposition</code> (brier exact decomposition) establishes <code>expectedBrier p q = p · (1 − p) + (q − p) · (q − p) ∧ p · (1 − p) ≤ expectedBrier p q ∧ (q ≠ p → p · (1 − p) &lt; expectedBrier p q)</code>; (2) <code>murphy_two_stratum_identity</code> (murphy two stratum identity) establishes <code>let pbar</code>.</p><p>All proofs are machine-checked in <code>MLEpidemicPredictionResolution.lean</code> (1,448 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20021-ml-epidemic-prediction-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "public health",
+    "hlth",
+    "epidemic",
+    "prediction"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.37933/nipes/7.4.2025.si75",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ]
+}
